@@ -13,13 +13,13 @@
       location: 'Mannargudi, Thiruvarur, Tamil Nadu - 614014',
       githubUrl: 'https://github.com/vasanth52',
       githubHandle: 'vasanth52.github.io',
-      linkedinUrl: 'https://www.linkedin.com/in/vasanth-elayaraja-a55096284',
+      linkedinUrl: 'https://www.linkedin.com/in/vasanth-elayaraja-6155803a7',
       linkedinLabel: 'Vasanth Elayaraja',
       socialLinks: [
         { platform: 'github', label: 'GitHub', url: 'https://github.com/vasanth52' },
-        { platform: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/in/vasanth-elayaraja-a55096284' },
+        { platform: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/in/vasanth-elayaraja-6155803a7' },
         { platform: 'twitter', label: 'Twitter / X', url: 'https://twitter.com/Vasanth2523?t=0dfrMhB_dpwnB9I-D7HwXQ&s=35' },
-        { platform: 'instagram', label: 'Instagram', url: 'https://instagram.com/_venom_vasanth' }
+        { platform: 'instagram', label: 'Instagram', url: 'https://www.instagram.com/vsnth.aura' }
       ]
     },
     summary:
