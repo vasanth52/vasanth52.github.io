@@ -220,6 +220,7 @@
       "platforms": ["Android", "iOS"],
       "category": "healthcare",
       "categoryLabel": "Healthcare & RTLS",
+      "banner": "assets/assets/banners/banner-trackerwave-lite.png",
       "tagline": "Clean Architecture RTLS mobile platform with Agora VoIP/Video, Zebra TC22R RFID, and live MQTT indoor telemetry.",
       "links": {
         "appStore": "https://apps.apple.com/us/app/trackerwave-lite/id6771668552",
@@ -269,6 +270,7 @@
       "platforms": ["Android", "iOS"],
       "category": "healthcare",
       "categoryLabel": "Healthcare & RTLS",
+      "banner": "assets/assets/banners/banner-tw-porter.png",
       "tagline": "Real-time hospital porter dispatch with lock-screen VoIP request alerts, lifecycle tracking, and in-request chat.",
       "links": {
         "appStore": "https://apps.apple.com/us/app/tw-porter/id6825624402",
@@ -314,6 +316,7 @@
       "platforms": ["Android", "iOS"],
       "category": "iot",
       "categoryLabel": "IoT & BLE",
+      "banner": "assets/assets/banners/banner-trackerwave-safetag.png",
       "tagline": "Zero-drop foreground BLE patient monitoring service with SOS/fall audible alarms and runtime QR configuration.",
       "links": {
         "appStore": "https://apps.apple.com/us/app/trackerwave-safetag/id6771667559",
@@ -355,6 +358,7 @@
       "platforms": ["Android", "iOS", "Windows", "macOS", "Linux"],
       "category": "signage",
       "categoryLabel": "Cross-Platform Signage",
+      "banner": "assets/assets/banners/banner-trackerwave-multi-display.png",
       "tagline": "5-platform dynamic signage and offline turn-by-turn indoor wayfinding client across 2D/3D maps and kiosks.",
       "screenshotLayout": "landscape",
       "screenshots": [
@@ -393,6 +397,7 @@
       "platforms": ["Android", "iOS"],
       "category": "crm",
       "categoryLabel": "Enterprise CRM & Loyalty",
+      "banner": "assets/assets/banners/banner-accurub-josh.png",
       "tagline": "Field workforce CRM used daily by 50+ staff with 30-min GPS route auditing and AI-driven visit summaries.",
       "links": {
         "playStore": "https://play.google.com/store/apps/details?id=com.accurub.accurubjosh"
@@ -429,6 +434,7 @@
       "platforms": ["Android", "iOS"],
       "category": "crm",
       "categoryLabel": "Enterprise CRM & Loyalty",
+      "banner": "assets/assets/banners/banner-lucas-tvs.png",
       "tagline": "High-concurrency QR coupon loyalty platform with KYC verification and automated UPI/Cashfree payouts.",
       "links": {
         "playStore": "https://play.google.com/store/apps/details?id=com.lucastvs.championsclub"

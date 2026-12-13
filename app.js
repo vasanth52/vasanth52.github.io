@@ -246,6 +246,13 @@
           (p) => `
           <article class="card project-card">
             <div class="project-top">
+              ${
+                p.banner
+                  ? `<button type="button" class="project-banner-btn" data-project-id="${escapeHtml(p.id)}" aria-label="View ${escapeHtml(p.title)} architecture and screenshots">
+                      <img src="${escapeHtml(p.banner)}" alt="${escapeHtml(p.title)} banner" loading="lazy">
+                    </button>`
+                  : ''
+              }
               <div class="project-meta-top">
                 <span class="category-badge">${escapeHtml(p.categoryLabel)}</span>
                 <div class="platform-list">
@@ -254,20 +261,6 @@
               </div>
               <h3 class="project-title">${escapeHtml(p.title)}</h3>
               <p class="project-tagline">${escapeHtml(p.tagline)}</p>
-              ${
-                Array.isArray(p.screenshots) && p.screenshots.length
-                  ? `<div class="project-preview-strip ${p.screenshotLayout === 'landscape' ? 'project-preview-strip-landscape' : ''}">
-                      ${p.screenshots
-                        .map(
-                          (shot) =>
-                            `<button type="button" class="project-thumb-btn" data-project-id="${escapeHtml(p.id)}" aria-label="View ${escapeHtml(p.title)} screenshot: ${escapeHtml(shot.caption || '')}">
-                              <img src="${escapeHtml(shot.src)}" alt="${escapeHtml(shot.caption || p.title)}" loading="lazy">
-                            </button>`
-                        )
-                        .join('')}
-                    </div>`
-                  : ''
-              }
               <ul class="project-highlights-preview">
                 ${p.highlights
                   .slice(0, 2)
