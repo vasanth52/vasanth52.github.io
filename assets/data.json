@@ -185,6 +185,13 @@
           "label": "Optimization & Deployments",
           "text": "Built client-side image compression pipelines slashing upload sizes by 60%, configured ProGuard rules, and managed store releases across Google Play and Apple App Store."
         }
+      ],
+      "projects": [
+        "Trackerwave Lite",
+        "TW Porter",
+        "Trackerwave SafeTag",
+        "Trackerwave Multi Display",
+        "Trackerwave Service"
       ]
     },
     {
@@ -210,6 +217,10 @@
           "label": "Third-Party & Hardware Integrations",
           "text": "Integrated third-party modules across 10+ RESTful APIs, Cashfree/Razorpay payment gateways, BLE modules, and OCR document extraction engines."
         }
+      ],
+      "projects": [
+        "Accurub Josh",
+        "Lucas TVS Champions Club"
       ]
     }
   ],
@@ -217,6 +228,7 @@
     {
       "id": "trackerwave-lite",
       "title": "Trackerwave Lite – Hospital Resource & RTLS Platform",
+      "company": "Trackerwave Pvt Ltd.",
       "platforms": ["Android", "iOS"],
       "category": "healthcare",
       "categoryLabel": "Healthcare & RTLS",
@@ -267,6 +279,7 @@
     {
       "id": "tw-porter",
       "title": "TW Porter – Hospital Porter Dispatch App",
+      "company": "Trackerwave Pvt Ltd.",
       "platforms": ["Android", "iOS"],
       "category": "healthcare",
       "categoryLabel": "Healthcare & RTLS",
@@ -313,6 +326,7 @@
     {
       "id": "trackerwave-safetag",
       "title": "Trackerwave SafeTag – Continuous BLE Patient Monitoring",
+      "company": "Trackerwave Pvt Ltd.",
       "platforms": ["Android", "iOS"],
       "category": "iot",
       "categoryLabel": "IoT & BLE",
@@ -355,6 +369,7 @@
     {
       "id": "trackerwave-multi-display",
       "title": "Trackerwave Multi Display – Indoor Wayfinder & Signage Engine",
+      "company": "Trackerwave Pvt Ltd.",
       "platforms": ["Android", "iOS", "Windows", "macOS", "Linux"],
       "category": "signage",
       "categoryLabel": "Cross-Platform Signage",
@@ -394,6 +409,7 @@
     {
       "id": "accurub-josh",
       "title": "Accurub Josh – Enterprise Sales CRM",
+      "company": "Brain Magic Technova Pvt Ltd.",
       "platforms": ["Android", "iOS"],
       "category": "crm",
       "categoryLabel": "Enterprise CRM & Loyalty",
@@ -431,6 +447,7 @@
     {
       "id": "lucas-tvs-champions-club",
       "title": "Lucas TVS Champions Club – Loyalty Application",
+      "company": "Brain Magic Technova Pvt Ltd.",
       "platforms": ["Android", "iOS"],
       "category": "crm",
       "categoryLabel": "Enterprise CRM & Loyalty",
@@ -473,6 +490,7 @@
   "otherProjects": [
     {
       "name": "Trackerwave Service",
+      "company": "Trackerwave Pvt Ltd.",
       "links": {
         "appStore": "https://apps.apple.com/us/app/trackerwave-service/id6792723365",
         "playStore": "https://play.google.com/store/apps/details?id=com.trackerwave.service"

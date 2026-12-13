@@ -1044,6 +1044,35 @@ button {
   color: var(--text);
 }
 
+.timeline-projects {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.timeline-projects-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-right: 4px;
+}
+
+.timeline-project-chip {
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: var(--bg-chip);
+  border: 1px solid var(--border);
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+
 /* Projects Grid */
 .projects-grid {
   display: grid;
@@ -1137,6 +1166,22 @@ button {
   font-size: 1.08rem;
   font-weight: 700;
   line-height: 1.35;
+}
+
+.project-company {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: var(--accent-alt);
+}
+
+.project-company svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
 }
 
 .project-tagline {
@@ -1390,6 +1435,15 @@ button {
   align-items: center;
   flex-wrap: wrap;
   gap: 8px;
+}
+
+.other-company-tag {
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--accent-alt-soft);
+  color: var(--accent-alt);
+  font-size: 0.72rem;
+  font-weight: 600;
 }
 
 .other-store-badge {

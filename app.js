@@ -65,7 +65,9 @@
     apple:
       '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.17.65-2.87 1.48-.63.72-1.18 1.89-1.03 3.01 1.1.08 2.21-.53 2.89-1.36Z"/></svg>',
     playStore:
-      '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.344V3.158c0-.517.224-.993.61-1.344zm11.243 11.244l2.743 2.743-9.956 5.662 7.213-8.405zm3.76-2.14l2.536 1.442c.782.445.782 1.565 0 2.01l-2.536 1.442-3.046-3.046 3.046-1.848zM7.64 2.537l9.956 5.662-2.743 2.743L7.64 2.537z"/></svg>'
+      '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.344V3.158c0-.517.224-.993.61-1.344zm11.243 11.244l2.743 2.743-9.956 5.662 7.213-8.405zm3.76-2.14l2.536 1.442c.782.445.782 1.565 0 2.01l-2.536 1.442-3.046-3.046 3.046-1.848zM7.64 2.537l9.956 5.662-2.743 2.743L7.64 2.537z"/></svg>',
+    building:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"></path></svg>'
   };
 
   function escapeHtml(str) {
@@ -192,6 +194,14 @@
               )
               .join('')}
           </ul>
+          ${
+            Array.isArray(exp.projects) && exp.projects.length
+              ? `<div class="timeline-projects">
+                  <span class="timeline-projects-label">Key Projects:</span>
+                  ${exp.projects.map((proj) => `<span class="timeline-project-chip">${escapeHtml(proj)}</span>`).join('')}
+                </div>`
+              : ''
+          }
         </article>`
       )
       .join('');
@@ -260,6 +270,11 @@
                 </div>
               </div>
               <h3 class="project-title">${escapeHtml(p.title)}</h3>
+              ${
+                p.company
+                  ? `<p class="project-company">${ICONS.building}<span>${escapeHtml(p.company)}</span></p>`
+                  : ''
+              }
               <p class="project-tagline">${escapeHtml(p.tagline)}</p>
               <ul class="project-highlights-preview">
                 ${p.highlights
@@ -310,7 +325,9 @@
         if (typeof item === 'string') {
           return `<span class="other-app-chip">${escapeHtml(item)}</span>`;
         }
-        return `<span class="other-app-chip other-app-chip-linked"><span>${escapeHtml(item.name)}</span>${renderStoreLinks(item.links, true)}</span>`;
+        return `<span class="other-app-chip other-app-chip-linked"><span>${escapeHtml(item.name)}</span>${
+          item.company ? `<span class="other-company-tag">${escapeHtml(item.company)}</span>` : ''
+        }${renderStoreLinks(item.links, true)}</span>`;
       })
       .join('');
   }
@@ -353,7 +370,7 @@
     const bodyEl = document.getElementById('modalBody');
     if (!project || !modal || !titleEl || !catEl || !bodyEl) return;
 
-    catEl.textContent = `${project.categoryLabel} · ${project.platforms.join(', ')}`;
+    catEl.textContent = `${project.company ? `${project.company} · ` : ''}${project.categoryLabel} · ${project.platforms.join(', ')}`;
     titleEl.textContent = project.title;
     bodyEl.innerHTML = `
       <p class="project-tagline">${escapeHtml(project.tagline)}</p>
