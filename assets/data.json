@@ -1,157 +1,521 @@
 {
-    "name": "vasanth Elayaraja",
-    "email": "hamza@mhmz.dev",
-    "subtitles": [
-        "Flutter Developer"
-    ],
-    "blackWhitePhotoURL": "https://drive.google.com/uc?export=view&id=1np1Or8kvpEmH5ghkFN5GJGqU8VAQRUCH",
-    "coloredPhotoURL": "https://drive.google.com/uc?export=view&id=1wE4FRqC9bRrzOqS64b48--ykLK1yklTJ",
+  "profile": {
+    "name": "Vasanth E",
+    "fullName": "Vasanth Elayaraja",
+    "brandName": "Vasanth",
+    "title": "Senior Flutter Developer",
+    "tagline": "Healthcare RTLS · IoT & BLE · Enterprise Mobile Architecture",
+    "phone": "+91 7397631232",
+    "email": "vasanthelayaraja25@gmail.com",
+    "location": "Mannargudi, Thiruvarur, Tamil Nadu - 614014",
+    "githubUrl": "https://github.com/vasanth52",
+    "githubHandle": "vasanth52.github.io",
+    "linkedinUrl": "https://www.linkedin.com/in/vasanth-elayaraja-a55096284",
+    "linkedinLabel": "Vasanth Elayaraja",
+    "photos": {
+      "hero": "assets/assets/photos/vasanth-hero.jpg",
+      "avatar": "assets/assets/photos/vasanth-avatar.jpg",
+      "colored": "assets/assets/photos/colored.png",
+      "blackWhite": "assets/assets/photos/black-white.png"
+    },
     "socialLinks": [
-        {
-            "platform": "facebook",
-            "url": "https://www.facebook.com/profile.php?id=100042867643900&mibextid=ZbWKwL"
-        },
-        {
-            "platform": "instagram",
-            "url": "https://instagram.com/_venom_vasanth"
-        },
-        {
-            "platform": "twitter",
-            "url": "https://twitter.com/Vasanth2523?t=0dfrMhB_dpwnB9I-D7HwXQ&s=35"
-        },
-        {
-            "platform": "linkedin",
-            "url": "https://www.linkedin.com/in/vasanth-elayaraja-a55096284"
-        },
-        {
-            "platform": "github",
-            "url": "https://github.com/vasanth52"
-        },
-        {
-            "platform": "medium",
-            "url": "https://mhamzadev.medium.com/"
-        }
-    ],
-    "aboutMeHeadline": "I'm Muhammad Hamza, a Flutter developer, Technical Writer and UI/UX Designer.",
-    "aboueMeDetails": "I'm a Final Year Computer Science student enrolled in COMSATS University, Islamabad. I have been developing mobile apps for over 2 years now. I have worked in teams for various startups and helped them in launching their prototypes and got valuable learning experience. I'm a former Google DSC lead and also CEO/Co-Founder Flutter Islamabad, Pakistan.",
-    "technologies": [
+      {
+        "platform": "github",
+        "label": "GitHub",
+        "url": "https://github.com/vasanth52"
+      },
+      {
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/vasanth-elayaraja-a55096284"
+      },
+      {
+        "platform": "twitter",
+        "label": "Twitter / X",
+        "url": "https://twitter.com/Vasanth2523?t=0dfrMhB_dpwnB9I-D7HwXQ&s=35"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://instagram.com/_venom_vasanth"
+      }
+    ]
+  },
+  "summary": "Results-driven Flutter Developer with 2+ years of experience engineering high-performance, cross-platform Android, iOS, and multi-platform enterprise applications across IoT, Healthcare RTLS, Enterprise CRM, and Smart Signage ecosystems. Specialized in offline-first Clean Architecture, low-latency telemetrics via MQTT/Mosquitto, persistent BLE background services, and real-time indoor wayfinding. Proven track record in bridging native platform layers (Kotlin MethodChannels, Zebra DataWedge, Agora RTC, OS Overlays) and deploying production builds to Google Play Store and Apple App Store.",
+  "metrics": [
+    {
+      "value": "2+",
+      "label": "Years Experience",
+      "detail": "Production Flutter & Native Bridging"
+    },
+    {
+      "value": "30+",
+      "label": "Apps Deployed",
+      "detail": "Android, iOS & Cross-Platform Desktop"
+    },
+    {
+      "value": "10+",
+      "label": "Enterprise Apps Led",
+      "detail": "Architecture, Sprints & Store Releases"
+    },
+    {
+      "value": "60%",
+      "label": "Upload Size Cut",
+      "detail": "Client-Side Media Compression Pipeline"
+    }
+  ],
+  "skills": [
+    {
+      "id": "languages",
+      "category": "Languages & Frameworks",
+      "icon": "code",
+      "items": [
         "Flutter",
         "Dart",
-        "Python",
-        "Java",
-        "C++",
-        "Flask"
-    ],
-    "services": [
-        {
-            "icon": "assets/services/app.png",
-            "name": "Mobile App Development",
-            "description": "Android app development via Flutter\n- Splash Screen\n- Firebase Auth/Cloud\n- REST APIs\n- Maps integration and more...!"
-        },
-        {
-            "icon": "assets/services/ui.png",
-            "name": "UI/UX Designing",
-            "description": "Modern UI/UX Designing\n- Adobe XD\n- Mobile & Web designs\n- Interactive UI designs\n- Responsiveness\n- Promo Videos and more..!"
-        },
-        {
-            "icon": "assets/services/rapid.png",
-            "name": "Rapid Prototyping",
-            "description": "Rapid Prototype via Flutter\n- Working MVP\n- Quick & Working prototype"
-        },
-        {
-            "icon": "assets/services/blog.png",
-            "name": "Technical Blog Writing",
-            "description": "Technical Blog writing\n- Medium blogs\n- Soothing header images\n- SEO friendly\n- Researched topics and more..!"
-        },
-        {
-            "icon": "assets/services/open.png",
-            "name": "Open Source - GitHub",
-            "description": "Open source GitHub Projects\n- Awesome README.md\n- Well documented\n- Header images and more...!"
-        }
-    ],
-    "hireMe": {
-        "whatsapp": "923460159889"
+        "Kotlin (Android Native)",
+        "Java (Native Analysis)",
+        "Swift (iOS Exposure)"
+      ]
     },
-    "projects": [
+    {
+      "id": "architecture",
+      "category": "Architecture & State Management",
+      "icon": "layers",
+      "items": [
+        "Clean Architecture",
+        "BLoC",
+        "Provider (ChangeNotifierProxyProvider)",
+        "GetX",
+        "Role-Based Access Control (RBAC)"
+      ]
+    },
+    {
+      "id": "realtime",
+      "category": "Real-Time, Media & Hardware",
+      "icon": "cpu",
+      "items": [
+        "Agora RTC Engine (VoIP & Video)",
+        "Picture-in-Picture (PiP)",
+        "Zebra DataWedge API (TC22/TC22R Handhelds)",
+        "UHF RFID (EPC)",
+        "1D/2D Barcode & QR Decoding",
+        "BLE (flutter_blue_plus, Isolated Foreground Tasks)",
+        "MQTT / Mosquitto (mqtt_client)",
+        "NFC (nfc_manager)"
+      ]
+    },
+    {
+      "id": "native",
+      "category": "Native Android Services",
+      "icon": "smartphone",
+      "items": [
+        "Foreground Services",
+        "System Window Overlays (WindowManager)",
+        "Lock-Screen Keyguard Dismiss (CallLockScreenActivity)",
+        "FlutterEngineCache",
+        "Broadcast Receivers"
+      ]
+    },
+    {
+      "id": "mapping",
+      "category": "Mapping & RTLS",
+      "icon": "map",
+      "items": [
+        "Real-Time Location Systems (RTLS)",
+        "Custom Vector Floor Plans (flutter_map, latlong2)",
+        "Turn-by-Turn Wayfinding",
+        "2D/3D Map Rendering",
+        "Geofencing"
+      ]
+    },
+    {
+      "id": "storage",
+      "category": "Local Storage & Networking",
+      "icon": "database",
+      "items": [
+        "Sqflite",
+        "Hive",
+        "Shared Preferences",
+        "REST APIs",
+        "Dio / Http",
+        "Offline-First Sync Engines",
+        "Dynamic SSL Handshakes",
+        "Client-Side Media Compression"
+      ]
+    },
+    {
+      "id": "devops",
+      "category": "DevOps & Tools",
+      "icon": "terminal",
+      "items": [
+        "Git",
+        "Google Play Console",
+        "Apple App Store Connect",
+        "ProGuard",
+        "CocoaPods",
+        "Firebase (FCM, Firestore, Auth)"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Trackerwave Pvt Ltd.",
+      "role": "Flutter Developer",
+      "period": "Apr 2026 to Present",
+      "current": true,
+      "summary": "Lead mobile architecture for enterprise healthcare RTLS and IoT solutions across Android, iOS, and multi-platform desktop targets.",
+      "highlights": [
         {
-            "title": "Awesome SnackBar",
-            "iconUrl": "https://drive.google.com/file/d/1EohcZdd5mg5dqHQIn24k_G0dpqQTFYwV/view?usp=sharing",
-            "bannerUrl": "assets/projects/medkitB.png",
-            "description": "A dart package including a wholesome experience of snackbar in your applications."
+          "label": "VoIP & Emergency Calling",
+          "text": "Engineered full-duplex voice/video calling using Agora RTC, native Android WindowManager overlays, lock-screen call receivers, and PiP multitasking for hospital ambulance and emergency dispatch teams."
         },
         {
-            "title": "MedKit",
-            "iconUrl": "https://drive.google.com/file/d/1nr1FHUkACm5cg2MpXKNftUeKw888NcJt/view?usp=sharing",
-            "bannerUrl": "assets/projects/medkitB.png",
-            "description": "A Phramacy app developed using Flutter powered with Firebase as database with Doctor and Patient panels."
+          "label": "Zebra Hardware & RFID",
+          "text": "Integrated Zebra DataWedge API via native Kotlin broadcast receivers on TC22R devices to support hardware-triggered 1D/2D barcode, QR, and UHF RFID batch scans for asset audits."
         },
         {
-            "title": "The Holy Qur'an",
-            "iconUrl": "https://drive.google.com/file/d/1jpkSQyGZP5EWPCIfRz-dU9TARXHN2P5o/view?usp=sharing",
-            "bannerUrl": "assets/projects/quranB.png",
-            "description": "Application of Holy book of Muslims, Al-Qur'an. Developed using Flutter. Powered with live RestAPI given in README.md"
+          "label": "Clinical Workflows & Security",
+          "text": "Designed dynamic RBAC guards across Inpatient, Outpatient, and Infant Security modules, implementing automated porter task routing and quick-access permission gates."
         },
         {
-            "title": "Here I Am",
-            "iconUrl": "assets/projects/hereiam.png",
-            "bannerUrl": "assets/projects/hereiamB.png",
-            "description": "Here I am is an Alert app that Sends alert SMS holding your location (Address and Google Maps) to your loved ones."
+          "label": "Alert Lifecycle & Timelines",
+          "text": "Revamped real-time movement histories with chronological visual timelines, multi-criteria date filters, and live unread notification badges across 7+ hospital departments."
         },
         {
-            "title": "COIVD 19 - Tracker",
-            "iconUrl": "assets/projects/covid.png",
-            "bannerUrl": "assets/projects/covidB.png",
-            "description": "A live trakcer for COVID19 stats across the Globe and my Home country Pakistan. It uses APIs so the data is live."
-        },
-        {
-            "title": "Messenger Chat Head UI",
-            "iconUrl": "assets/projects/messenger.png",
-            "bannerUrl": "",
-            "description": "Tried to clone the famous Chat Heads by Facebook Messenger using Flutter. Its basically in-app not exactly like the original chat head."
-        },
-        {
-            "title": "flutter.dev - Flutter Web",
-            "iconUrl": "assets/projects/flutter.png",
-            "bannerUrl": "",
-            "description": "Flutter Official Site clone using Flutter Web. Try the live site here. For the time being its not responsive fully so there might be responsiveness issues."
-        },
-        {
-            "title": "Earbender",
-            "iconUrl": "assets/projects/earbender.png",
-            "bannerUrl": "",
-            "description": "A concept of Music App developed using Flutter. Having functionality of playing Audio."
-        },
-        {
-            "title": "File Transfer Protocol",
-            "iconUrl": "assets/projects/java.png",
-            "bannerUrl": "",
-            "description": "A simple GUI based Java application that sends file from Client to Server but not the other way around."
-        },
-        {
-            "title": "My Order",
-            "iconUrl": "assets/projects/android.png",
-            "bannerUrl": "",
-            "description": "A concept app for self-services at various restaurants now a days. More like a Restaurant Ordering System."
-        },
-        {
-            "title": "Hidev",
-            "iconUrl": "assets/services/open.png",
-            "bannerUrl": "",
-            "description": "Its my end semester project. The whole design I developed here is an inspiration from my favortie Flutter Developer Marcin Szałek and his blog Fidev."
+          "label": "Optimization & Deployments",
+          "text": "Built client-side image compression pipelines slashing upload sizes by 60%, configured ProGuard rules, and managed store releases across Google Play and Apple App Store."
         }
-    ],
-    "contact": [
+      ]
+    },
+    {
+      "company": "Brain Magic Technova Pvt Ltd.",
+      "role": "Flutter Developer",
+      "period": "Dec 2023 to Feb 2026 (2 Years 2 Months)",
+      "current": false,
+      "summary": "Served as Project In-Charge for 10+ enterprise mobile apps, driving system architecture, UI layout, development sprints, code reviews, and store releases.",
+      "highlights": [
         {
-            "param": "address",
-            "value": "Mannargudi, Thiruvarur"
+          "label": "Enterprise App Delivery",
+          "text": "Engineered and deployed 30+ cross-platform Flutter applications across CRM, IoT, logistics, and industrial enterprise workflows."
         },
         {
-            "param": "phone",
-            "value": "+92 7397631232"
+          "label": "Legacy Android Migration",
+          "text": "Migrated 2 legacy native Android production codebases (Java & Kotlin) into modular Flutter apps, matching native speed and cutting cross-platform maintenance overhead by 50%."
         },
         {
-            "param": "email",
-            "value": "vasanthelayaraja25@gmail.com"
+          "label": "Offline-First Architecture",
+          "text": "Designed an offline-first data layer with Hive and Sqflite, ensuring operational business continuity in low-bandwidth or disconnected field environments."
+        },
+        {
+          "label": "Third-Party & Hardware Integrations",
+          "text": "Integrated third-party modules across 10+ RESTful APIs, Cashfree/Razorpay payment gateways, BLE modules, and OCR document extraction engines."
         }
-    ]
+      ]
+    }
+  ],
+  "keyProjects": [
+    {
+      "id": "trackerwave-lite",
+      "title": "Trackerwave Lite – Hospital Resource & RTLS Platform",
+      "platforms": ["Android", "iOS"],
+      "category": "healthcare",
+      "categoryLabel": "Healthcare & RTLS",
+      "tagline": "Clean Architecture RTLS mobile platform with Agora VoIP/Video, Zebra TC22R RFID, and live MQTT indoor telemetry.",
+      "links": {
+        "appStore": "https://apps.apple.com/us/app/trackerwave-lite/id6771668552",
+        "playStore": "https://play.google.com/store/apps/details?id=com.trackerwave.lite"
+      },
+      "screenshots": [
+        {
+          "src": "assets/assets/projects/trackerwave-lite.jpg",
+          "caption": "Alerts, Asset Management & Live Dashboard"
+        },
+        {
+          "src": "assets/assets/projects/trackerwave-lite-assets.jpg",
+          "caption": "RFID/QR Asset Management & Call Overlay Prompt"
+        },
+        {
+          "src": "assets/assets/projects/trackerwave-lite-tasks.jpg",
+          "caption": "Asset Task Details, Routines & Work Orders"
+        }
+      ],
+      "tags": ["Clean Architecture", "Provider", "Agora RTC", "PushKit/CallKit", "Zebra TC22R", "MQTT", "flutter_map", "SQLite"],
+      "highlights": [
+        {
+          "label": "Architecture",
+          "text": "Clean Architecture (Data, Domain, Presentation) with Provider (ChangeNotifierProxyProvider) for session-based dependency injection; SQLite offline cache."
+        },
+        {
+          "label": "Emergency Audio/Video Calling",
+          "text": "Real-time duplex calling with Agora RTC; Android foreground call overlays and lock-screen notifications; iOS VoIP calling via PushKit + CallKit, ringing even when the app is closed; FCM push."
+        },
+        {
+          "label": "Zebra Enterprise RFID/Barcode Engine",
+          "text": "Native broadcast decoders for Zebra TC22R scan intents, powering audit sessions and inventory reconciliation, plus NFC, BLE and QR/barcode scanning."
+        },
+        {
+          "label": "Real-Time Telemetrics",
+          "text": "Mosquitto MQTT (mqtt_client) and REST feeds render live positions of assets, clinicians and infants on indoor floor plans (flutter_map, latlong2)."
+        },
+        {
+          "label": "Hospital Security & Logistics",
+          "text": "Infant Protection alerts, Porter dispatch queues, Inpatient/Outpatient tracking, role-based permissions, WebView-embedded forms and reports, live notification counters."
+        }
+      ]
+    },
+    {
+      "id": "tw-porter",
+      "title": "TW Porter – Hospital Porter Dispatch App",
+      "platforms": ["Android", "iOS"],
+      "category": "healthcare",
+      "categoryLabel": "Healthcare & RTLS",
+      "tagline": "Real-time hospital porter dispatch with lock-screen VoIP request alerts, lifecycle tracking, and in-request chat.",
+      "links": {
+        "appStore": "https://apps.apple.com/us/app/tw-porter/id6825624402",
+        "playStore": "https://play.google.com/store/apps/details?id=com.trackerwave.porter"
+      },
+      "screenshots": [
+        {
+          "src": "assets/assets/projects/tw-porter-1.jpg",
+          "caption": "Shift Start & Off-Duty Dashboard"
+        },
+        {
+          "src": "assets/assets/projects/tw-porter-2.jpg",
+          "caption": "Active Duty & Job Queue Counters"
+        },
+        {
+          "src": "assets/assets/projects/tw-porter-3.jpg",
+          "caption": "Incoming Request Pickup/Drop & Accept Flow"
+        }
+      ],
+      "tags": ["Flutter", "Provider", "PushKit & CallKit", "FCM", "Lock-Screen UI", "WebView", "RBAC"],
+      "highlights": [
+        {
+          "label": "Architecture",
+          "text": "Flutter with Provider state management; REST APIs with automatic token refresh; QR-based environment setup."
+        },
+        {
+          "label": "Request Alerts",
+          "text": "Firebase push on Android and PushKit VoIP with CallKit on iOS, ringing even when the app is closed. A native Android call screen shows over the lock screen and other apps, with Accept, Reject and Info."
+        },
+        {
+          "label": "Porter Workflow",
+          "text": "Duty start and end, request lifecycle from accept to complete, self-requests, history timeline, pool groups."
+        },
+        {
+          "label": "Collaboration",
+          "text": "Per-request chat, document upload, WebView forms, role-based permissions."
+        }
+      ]
+    },
+    {
+      "id": "trackerwave-safetag",
+      "title": "Trackerwave SafeTag – Continuous BLE Patient Monitoring",
+      "platforms": ["Android", "iOS"],
+      "category": "iot",
+      "categoryLabel": "IoT & BLE",
+      "tagline": "Zero-drop foreground BLE patient monitoring service with SOS/fall audible alarms and runtime QR configuration.",
+      "links": {
+        "appStore": "https://apps.apple.com/us/app/trackerwave-safetag/id6771667559",
+        "playStore": "https://play.google.com/store/apps/details?id=com.trackerwave.safetag"
+      },
+      "screenshots": [
+        {
+          "src": "assets/assets/projects/safetag-home.jpg",
+          "caption": "Patient Home, BLE Tag Scan & Alerts"
+        },
+        {
+          "src": "assets/assets/projects/safetag-sos.jpg",
+          "caption": "SOS Alert & Acknowledgment Dialog"
+        },
+        {
+          "src": "assets/assets/projects/safetag-login.jpg",
+          "caption": "QR Facility Config & Sign-In"
+        }
+      ],
+      "tags": ["flutter_blue_plus", "Foreground Service", "FCM", "Local Notifications", "Audioplayers", "QR Config"],
+      "highlights": [
+        {
+          "label": "Persistent Connectivity",
+          "text": "Built a zero-drop BLE scanner utilizing flutter_foreground_task and flutter_blue_plus running as an isolated OS foreground service, preserving Bluetooth pairing during background execution and device restarts."
+        },
+        {
+          "label": "Emergency Alert Dispatcher",
+          "text": "Configured a high-priority push notification engine with Firebase Cloud Messaging (FCM) and flutter_local_notifications, triggering real-time audible alarms via audioplayers upon SOS press or fall alerts."
+        },
+        {
+          "label": "Dynamic Configuration",
+          "text": "Implemented a camera QR-scan setup (mobile_scanner) to bind API base URLs, facility IDs, and tenant keys dynamically at runtime without app rebuilds."
+        }
+      ]
+    },
+    {
+      "id": "trackerwave-multi-display",
+      "title": "Trackerwave Multi Display – Indoor Wayfinder & Signage Engine",
+      "platforms": ["Android", "iOS", "Windows", "macOS", "Linux"],
+      "category": "signage",
+      "categoryLabel": "Cross-Platform Signage",
+      "tagline": "5-platform dynamic signage and offline turn-by-turn indoor wayfinding client across 2D/3D maps and kiosks.",
+      "screenshotLayout": "landscape",
+      "screenshots": [
+        {
+          "src": "assets/assets/projects/multi-display-3d-campus.jpg",
+          "caption": "3D Campus Model & Multi-Floor Kiosk View"
+        },
+        {
+          "src": "assets/assets/projects/multi-display-wayfinder.jpg",
+          "caption": "3D Turn-by-Turn Indoor Wayfinding Route"
+        },
+        {
+          "src": "assets/assets/projects/multi-display-login.jpg",
+          "caption": "Indoor Wayfinder Kiosk Authentication"
+        },
+        {
+          "src": "assets/assets/projects/multi-display-env.jpg",
+          "caption": "QR & Dynamic Environment Configuration"
+        }
+      ],
+      "tags": ["Cross-Platform", "2D/3D Maps", "Turn-by-Turn Wayfinding", "SQLite Offline Graph", "Smart Queue"],
+      "highlights": [
+        {
+          "label": "Dynamic Display Engine",
+          "text": "Developed a multi-platform client (Android, iOS, Windows, macOS, Linux) serving dynamic operational modes (2D Floor Maps, 3D Interactive Maps, Smart Queue Displays, Reception Ticket Kiosks) governed by backend display attributes."
+        },
+        {
+          "label": "Indoor Navigation",
+          "text": "Integrated turn-by-turn navigation across floor nodes, path edges, and points of interest (POI) synchronized into local SQLite storage for fully offline map traversal."
+        }
+      ]
+    },
+    {
+      "id": "accurub-josh",
+      "title": "Accurub Josh – Enterprise Sales CRM",
+      "platforms": ["Android", "iOS"],
+      "category": "crm",
+      "categoryLabel": "Enterprise CRM & Loyalty",
+      "tagline": "Field workforce CRM used daily by 50+ staff with 30-min GPS route auditing and AI-driven visit summaries.",
+      "links": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.accurub.accurubjosh"
+      },
+      "screenshots": [
+        {
+          "src": "assets/assets/projects/accurub-home.png",
+          "caption": "Field Workforce CRM Home & Visit Targets"
+        },
+        {
+          "src": "assets/assets/projects/accurub-catalogue.png",
+          "caption": "Product, Segment & OEM Catalogue"
+        }
+      ],
+      "tags": ["Enterprise CRM", "GPS Route Audit", "Order Booking", "Payment Tracking", "AI Visit Summary"],
+      "highlights": [
+        {
+          "label": "Field Workforce Scale",
+          "text": "Architected a field workforce CRM application utilized daily by 50+ sales managers and field executives."
+        },
+        {
+          "label": "Real-Time GPS Auditing",
+          "text": "Built real-time location auditing via GPS, logging employee attendance and tracking field routes at 30-minute intervals."
+        },
+        {
+          "label": "Sales & AI Reporting",
+          "text": "Delivered order booking pipelines, campaign managers, and payment tracking modules with an automated AI-driven visit report summary generator."
+        }
+      ]
+    },
+    {
+      "id": "lucas-tvs-champions-club",
+      "title": "Lucas TVS Champions Club – Loyalty Application",
+      "platforms": ["Android", "iOS"],
+      "category": "crm",
+      "categoryLabel": "Enterprise CRM & Loyalty",
+      "tagline": "High-concurrency QR coupon loyalty platform with KYC verification and automated UPI/Cashfree payouts.",
+      "links": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.lucastvs.championsclub"
+      },
+      "screenshots": [
+        {
+          "src": "assets/assets/projects/lucas-tvs-dashboard.png",
+          "caption": "Loyalty Points Dashboard & Menus"
+        },
+        {
+          "src": "assets/assets/projects/lucas-tvs-redeem.png",
+          "caption": "Tier Gauge & KYC Redeem Request"
+        },
+        {
+          "src": "assets/assets/projects/lucas-tvs-catalogue.png",
+          "caption": "Product & Part Search Catalogue"
+        },
+        {
+          "src": "assets/assets/projects/lucas-tvs-login.png",
+          "caption": "Dealer Authentication Screen"
+        }
+      ],
+      "tags": ["QR Redemption", "KYC Verification", "Cashfree API", "UPI Payouts", "High Concurrency"],
+      "highlights": [
+        {
+          "label": "Concurrent QR Redemption",
+          "text": "Implemented a secure QR coupon redemption system processing 500+ dealer claims simultaneously with real-time verification."
+        },
+        {
+          "label": "KYC & Instant Payouts",
+          "text": "Built KYC verification and automated UPI/Cashfree cash redemption pipelines directly to retailer bank accounts."
+        }
+      ]
+    }
+  ],
+  "otherProjects": [
+    {
+      "name": "Trackerwave Service",
+      "links": {
+        "appStore": "https://apps.apple.com/us/app/trackerwave-service/id6792723365",
+        "playStore": "https://play.google.com/store/apps/details?id=com.trackerwave.service"
+      }
+    },
+    "V Track",
+    "GAM Tool",
+    "Lucas TVS Filters",
+    "SalesCrest",
+    "JK Fenner Belt Selection Guide",
+    "Fumigation Booking App",
+    "Delphi TVS Product Catalogue",
+    "Sri Sai Warehouse Management App (QR-based inventory)",
+    "Language Learn Easy",
+    "TEL Sales and Service",
+    "Brethioxne – Alcohol Detector & Attendance App (BLE + AI)",
+    "JK Fenner Interactive Display App",
+    "Roots Hotspot",
+    "PhysioPilot"
+  ],
+  "education": [
+    {
+      "degree": "B.E – Computer Science Engineering",
+      "period": "2019 – 2023",
+      "score": "CGPA : 7.41",
+      "institution": "Christian College of Engineering and Technology",
+      "affiliation": "Anna University",
+      "type": "Degree"
+    },
+    {
+      "degree": "Flutter & Dart: Complete Full Stack Mobile App Development",
+      "period": "Jan to Jun 2023 (6 Months)",
+      "score": "Certification",
+      "institution": "Yazhwin Pvt.Lmt.",
+      "affiliation": "Professional Training",
+      "type": "Certification"
+    },
+    {
+      "degree": "AI Tools & Claude Workshop",
+      "period": "Nov 15, 2026",
+      "score": "be10X Verified",
+      "institution": "be10X",
+      "affiliation": "Completion Certificate",
+      "type": "Certification",
+      "highlights": [
+        "Create presentations using AI in under 5 min",
+        "Analyse data using AI in under 30 min",
+        "Code and Debug using AI in under 10 min"
+      ]
+    }
+  ]
 }

@@ -1,12 +1,12 @@
 {
-    "name": "flutter_application_1",
-    "short_name": "flutter_application_1",
+    "name": "Vasanth Elayaraja — Senior Flutter Developer",
+    "short_name": "Vasanth E",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#090d16",
+    "theme_color": "#e11d48",
+    "description": "Portfolio of Vasanth Elayaraja — Senior Flutter Developer specializing in Healthcare RTLS, IoT, BLE, and Enterprise Cross-Platform Applications.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {

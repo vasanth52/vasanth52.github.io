@@ -1,59 +1,439 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-theme="dark">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/">
-
   <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="flutter_application_1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Vasanth Elayaraja — Senior Flutter Developer</title>
+  <meta name="description" content="Portfolio of Vasanth Elayaraja (Vasanth E), Senior Flutter Developer specializing in Healthcare RTLS, IoT, BLE, Agora VoIP, Zebra DataWedge, and Enterprise Cross-Platform Mobile Applications.">
+  <meta name="theme-color" content="#090d16">
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>flutter_application_1</title>
   <link rel="manifest" href="manifest.json">
-
+  <link rel="stylesheet" href="styles.css">
   <script>
-    // The value below is injected by flutter build, do not touch.
-    const serviceWorkerVersion = "87563408";
+    // Apply saved theme before paint to prevent flash
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (_) {}
+      // Unregister legacy Flutter service worker if present
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function (regs) {
+          regs.forEach(function (r) { r.unregister(); });
+        }).catch(function () {});
+      }
+    })();
   </script>
-  <!-- This script adds the flutter initialization JS code -->
-  <script src="flutter.js" defer></script>
 </head>
 <body>
-  <script>
-    window.addEventListener('load', function(ev) {
-      // Download main.dart.js
-      _flutter.loader.loadEntrypoint({
-        serviceWorker: {
-          serviceWorkerVersion: serviceWorkerVersion,
-        },
-        onEntrypointLoaded: function(engineInitializer) {
-          engineInitializer.initializeEngine().then(function(appRunner) {
-            appRunner.runApp();
-          });
-        }
-      });
-    });
-  </script>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Ambient Background Accents -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Vasanth Elayaraja Home">
+        <span class="brand-bracket">&lt;</span>
+        <span class="brand-signature">Vasanth</span>
+        <span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle Light/Dark Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm hide-mobile">Hire Me</a>
+
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile / Tablet Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#skills" class="mobile-nav-link">Technical Skills</a>
+        <a href="#experience" class="mobile-nav-link">Experience</a>
+        <a href="#projects" class="mobile-nav-link">Key Projects</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Senior Flutter Developer · Trackerwave Pvt Ltd.</span>
+          </div>
+
+          <p class="hero-greeting">
+            Hello, I'm <img src="assets/assets/hi.gif" alt="" class="wave-gif" width="24" height="24" loading="eager">
+          </p>
+
+          <h1 class="hero-title">
+            Vasanth <span class="text-gradient">Elayaraja</span>
+          </h1>
+
+          <p class="hero-subtitle" id="heroTagline">
+            Healthcare RTLS · IoT &amp; BLE · Enterprise Mobile Architecture
+          </p>
+
+          <p class="hero-description" id="heroSummary">
+            Engineering high-performance Android, iOS, and cross-platform desktop applications with offline-first Clean Architecture, MQTT telemetry, persistent BLE foreground services, native Kotlin MethodChannels, and real-time indoor wayfinding.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get in Touch</span>
+            </a>
+            <button type="button" class="btn btn-ghost copy-trigger" data-copy="vasanthelayaraja25@gmail.com" data-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+
+          <div class="hero-meta-row">
+            <div class="hero-socials" id="heroSocials" aria-label="Social Links"></div>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <span class="hero-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>Mannargudi, Tamil Nadu, India</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-card-glow" aria-hidden="true"></div>
+            <div class="profile-frame">
+              <img src="assets/assets/photos/vasanth-hero.jpg" alt="Portrait of Vasanth Elayaraja, Senior Flutter Developer" class="profile-portrait">
+            </div>
+            <div class="profile-card-footer">
+              <div class="profile-badge-row">
+                <span class="mini-chip">Flutter &amp; Dart</span>
+                <span class="mini-chip">Kotlin Native</span>
+                <span class="mini-chip">Agora RTC</span>
+                <span class="mini-chip">BLE &amp; MQTT</span>
+              </div>
+              <div class="profile-stats-mini">
+                <div>
+                  <strong>30+</strong>
+                  <span>Apps Shipped</span>
+                </div>
+                <div>
+                  <strong>2+ Yrs</strong>
+                  <span>Experience</span>
+                </div>
+                <div>
+                  <strong>5</strong>
+                  <span>Platforms</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Metrics Strip -->
+    <section class="metrics-section" aria-label="Key Career Metrics">
+      <div class="container">
+        <div class="metrics-grid" id="metricsGrid"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Profile</span>
+          <h2 class="section-title">Professional Summary</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-summary-card">
+            <p class="about-lead" id="aboutFullSummary"></p>
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                </span>
+                <div>
+                  <h3>Clean Offline-First Architecture</h3>
+                  <p>Modular Data/Domain/Presentation layers with Provider, BLoC, Sqflite &amp; Hive sync engines.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg>
+                </span>
+                <div>
+                  <h3>Hardware, BLE &amp; Real-Time RTLS</h3>
+                  <p>Zebra TC22R RFID/Barcode, persistent BLE foreground services, Mosquitto MQTT, and 2D/3D indoor wayfinding.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                </span>
+                <div>
+                  <h3>Native Platform Bridging</h3>
+                  <p>Kotlin MethodChannels, Android WindowManager overlays, lock-screen call screens, PushKit/CallKit &amp; Agora RTC.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="card about-info-card" aria-label="Quick Contact Details">
+            <div class="about-avatar-row">
+              <img src="assets/assets/photos/vasanth-avatar.jpg" alt="Vasanth E formal portrait" class="about-avatar" width="64" height="64">
+              <div>
+                <h3 class="about-card-name">Vasanth E</h3>
+                <p class="about-card-role">Senior Flutter Developer</p>
+              </div>
+            </div>
+
+            <dl class="quick-details">
+              <div>
+                <dt>Location</dt>
+                <dd>Mannargudi, Thiruvarur, Tamil Nadu - 614014</dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+917397631232">+91 7397631232</a></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:vasanthelayaraja25@gmail.com">vasanthelayaraja25@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt>GitHub</dt>
+                <dd><a href="https://github.com/vasanth52" target="_blank" rel="noopener noreferrer">vasanth52.github.io</a></dd>
+              </div>
+              <div>
+                <dt>LinkedIn</dt>
+                <dd><a href="https://www.linkedin.com/in/vasanth-elayaraja-a55096284" target="_blank" rel="noopener noreferrer">Vasanth Elayaraja</a></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-eyebrow">Tech Stack</span>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">Core frameworks, native Android/iOS bridges, RTLS mapping, and production DevOps tooling.</p>
+          </div>
+          <div class="filter-bar" id="skillFilters" role="tablist" aria-label="Filter skill categories"></div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Professional Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Career</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-subtitle">Leading mobile architecture, enterprise deliveries, and hardware-integrated production releases.</p>
+        </div>
+
+        <div class="timeline" id="experienceTimeline"></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-eyebrow">Portfolio</span>
+            <h2 class="section-title">Key Projects</h2>
+            <p class="section-subtitle">Production healthcare RTLS, BLE monitoring, indoor wayfinding, and enterprise CRM apps.</p>
+          </div>
+          <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Filter projects by domain"></div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+
+        <!-- Other Projects Showcase -->
+        <div class="other-projects-panel card">
+          <div class="other-projects-header">
+            <div>
+              <h3>Other Production &amp; Client Applications <span class="count-badge" id="otherProjectsCount">15</span></h3>
+              <p>Additional shipped Flutter &amp; enterprise apps across industrial catalogues, IoT/BLE, warehouse QR, and loyalty workflows.</p>
+            </div>
+            <label class="search-box" aria-label="Filter other projects">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <input type="search" id="otherProjectsSearch" placeholder="Search apps (e.g. BLE, QR, TVS)...">
+            </label>
+          </div>
+          <div class="other-projects-list" id="otherProjectsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Credentials</span>
+          <h2 class="section-title">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="education-grid" id="educationGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-banner card">
+          <div class="contact-banner-copy">
+            <span class="section-eyebrow">Let's Connect</span>
+            <h2 class="section-title">Ready to build high-impact mobile &amp; IoT products</h2>
+            <p class="section-subtitle">
+              Open to senior Flutter engineering discussions, healthcare RTLS &amp; BLE architecture, and cross-platform mobile consulting.
+            </p>
+            <div class="contact-cta-group">
+              <a href="mailto:vasanthelayaraja25@gmail.com" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <span>Email Vasanth</span>
+              </a>
+              <a href="tel:+917397631232" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span>Call +91 7397631232</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-cards">
+            <div class="contact-tile">
+              <div class="contact-tile-info">
+                <span class="contact-tile-label">Email</span>
+                <a href="mailto:vasanthelayaraja25@gmail.com" class="contact-tile-value">vasanthelayaraja25@gmail.com</a>
+              </div>
+              <button type="button" class="copy-chip copy-trigger" data-copy="vasanthelayaraja25@gmail.com" data-label="Email" aria-label="Copy email address">Copy</button>
+            </div>
+
+            <div class="contact-tile">
+              <div class="contact-tile-info">
+                <span class="contact-tile-label">Phone</span>
+                <a href="tel:+917397631232" class="contact-tile-value">+91 7397631232</a>
+              </div>
+              <button type="button" class="copy-chip copy-trigger" data-copy="+91 7397631232" data-label="Phone" aria-label="Copy phone number">Copy</button>
+            </div>
+
+            <div class="contact-tile">
+              <div class="contact-tile-info">
+                <span class="contact-tile-label">Location</span>
+                <span class="contact-tile-value">Mannargudi, Thiruvarur, Tamil Nadu - 614014</span>
+              </div>
+            </div>
+
+            <div class="contact-tile">
+              <div class="contact-tile-info">
+                <span class="contact-tile-label">Profiles</span>
+                <div class="contact-profile-links">
+                  <a href="https://github.com/vasanth52" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <span>·</span>
+                  <a href="https://www.linkedin.com/in/vasanth-elayaraja-a55096284" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear">2026</span> Vasanth Elayaraja · Senior Flutter Developer</p>
+      <div class="footer-links">
+        <a href="https://github.com/vasanth52" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/vasanth-elayaraja-a55096284" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:vasanthelayaraja25@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog card">
+      <div class="modal-header">
+        <div>
+          <span class="modal-category" id="modalCategory"></span>
+          <h3 class="modal-title" id="modalTitle"></h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="modalClose" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
 </body>
 </html>
