@@ -6,11 +6,11 @@
       name: 'Vasanth E',
       fullName: 'Vasanth Elayaraja',
       brandName: 'Vasanth',
-      title: 'Senior Flutter Developer',
+      title: 'Flutter Developer | Mobile Application Engineer',
       tagline: 'Healthcare RTLS · IoT & BLE · Enterprise Mobile Architecture',
       phone: '+91 7397631232',
       email: 'vasanthelayaraja25@gmail.com',
-      location: 'Mannargudi, Thiruvarur, Tamil Nadu - 614014',
+      location: 'Tamil Nadu, India (Open to Relocation / Remote)',
       githubUrl: 'https://github.com/vasanth52',
       githubHandle: 'vasanth52.github.io',
       linkedinUrl: 'https://www.linkedin.com/in/vasanth-elayaraja-6155803a7',
@@ -23,12 +23,12 @@
       ]
     },
     summary:
-      'Results-driven Flutter Developer with 2+ years of experience engineering high-performance, cross-platform Android, iOS, and multi-platform enterprise applications across IoT, Healthcare RTLS, Enterprise CRM, and Smart Signage ecosystems. Specialized in offline-first Clean Architecture, low-latency telemetrics via MQTT/Mosquitto, persistent BLE background services, and real-time indoor wayfinding. Proven track record in bridging native platform layers (Kotlin MethodChannels, Zebra DataWedge, Agora RTC, OS Overlays) and deploying production builds to Google Play Store and Apple App Store.',
+      'Results-driven Flutter Developer with nearly 3 years of experience architecting and deploying cross-platform Android, iOS, and desktop applications across Healthcare RTLS, IoT, Enterprise CRM, and Smart Signage. Specialized in Clean Architecture, offline-first SQLite/Hive synchronization, low-latency MQTT telemetry, persistent BLE foreground services, and indoor wayfinding. Proven track record in native platform integration (Kotlin MethodChannel/EventChannel, iOS PushKit/CallKit, Zebra DataWedge, Agora RTC), unit and widget testing, and production releases across Google Play Store, Apple App Store, and TestFlight.',
     metrics: [
-      { value: '2+', label: 'Years Experience', detail: 'Production Flutter & Native Bridging' },
-      { value: '30+', label: 'Apps Deployed', detail: 'Android, iOS & Cross-Platform Desktop' },
-      { value: '10+', label: 'Enterprise Apps Led', detail: 'Architecture, Sprints & Store Releases' },
-      { value: '60%', label: 'Upload Size Cut', detail: 'Client-Side Media Compression Pipeline' }
+      { value: '~3 Yrs', label: 'Years Experience', detail: 'Cross-Platform Android, iOS & Desktop' },
+      { value: '30+', label: 'Flutter Applications', detail: 'Healthcare RTLS, IoT, CRM & Signage' },
+      { value: '15+', label: 'Store Deployments', detail: 'Google Play, App Store & TestFlight' },
+      { value: '60%', label: 'Payload Size Cut', detail: 'Client-Side Media Compression Pipeline' }
     ],
     skills: [],
     experience: [],

@@ -3,11 +3,11 @@
     "name": "Vasanth E",
     "fullName": "Vasanth Elayaraja",
     "brandName": "Vasanth",
-    "title": "Senior Flutter Developer",
+    "title": "Flutter Developer | Mobile Application Engineer",
     "tagline": "Healthcare RTLS · IoT & BLE · Enterprise Mobile Architecture",
     "phone": "+91 7397631232",
     "email": "vasanthelayaraja25@gmail.com",
-    "location": "Mannargudi, Thiruvarur, Tamil Nadu - 614014",
+    "location": "Tamil Nadu, India (Open to Relocation / Remote)",
     "githubUrl": "https://github.com/vasanth52",
     "githubHandle": "vasanth52.github.io",
     "linkedinUrl": "https://www.linkedin.com/in/vasanth-elayaraja-6155803a7",
@@ -41,26 +41,26 @@
       }
     ]
   },
-  "summary": "Results-driven Flutter Developer with 2+ years of experience engineering high-performance, cross-platform Android, iOS, and multi-platform enterprise applications across IoT, Healthcare RTLS, Enterprise CRM, and Smart Signage ecosystems. Specialized in offline-first Clean Architecture, low-latency telemetrics via MQTT/Mosquitto, persistent BLE background services, and real-time indoor wayfinding. Proven track record in bridging native platform layers (Kotlin MethodChannels, Zebra DataWedge, Agora RTC, OS Overlays) and deploying production builds to Google Play Store and Apple App Store.",
+  "summary": "Results-driven Flutter Developer with nearly 3 years of experience architecting and deploying cross-platform Android, iOS, and desktop applications across Healthcare RTLS, IoT, Enterprise CRM, and Smart Signage. Specialized in Clean Architecture, offline-first SQLite/Hive synchronization, low-latency MQTT telemetry, persistent BLE foreground services, and indoor wayfinding. Proven track record in native platform integration (Kotlin MethodChannel/EventChannel, iOS PushKit/CallKit, Zebra DataWedge, Agora RTC), unit and widget testing, and production releases across Google Play Store, Apple App Store, and TestFlight.",
   "metrics": [
     {
-      "value": "2+",
+      "value": "~3 Yrs",
       "label": "Years Experience",
-      "detail": "Production Flutter & Native Bridging"
+      "detail": "Cross-Platform Android, iOS & Desktop"
     },
     {
       "value": "30+",
-      "label": "Apps Deployed",
-      "detail": "Android, iOS & Cross-Platform Desktop"
+      "label": "Flutter Applications",
+      "detail": "Healthcare RTLS, IoT, CRM & Signage"
     },
     {
-      "value": "10+",
-      "label": "Enterprise Apps Led",
-      "detail": "Architecture, Sprints & Store Releases"
+      "value": "15+",
+      "label": "Store Deployments",
+      "detail": "Google Play, App Store & TestFlight"
     },
     {
       "value": "60%",
-      "label": "Upload Size Cut",
+      "label": "Payload Size Cut",
       "detail": "Client-Side Media Compression Pipeline"
     }
   ],
@@ -72,9 +72,11 @@
       "items": [
         "Flutter",
         "Dart",
-        "Kotlin (Android Native)",
-        "Java (Native Analysis)",
-        "Swift (iOS Exposure)"
+        "Kotlin (Android)",
+        "Java",
+        "Swift (iOS)",
+        "Android SDK",
+        "iOS SDK"
       ]
     },
     {
@@ -83,77 +85,77 @@
       "icon": "layers",
       "items": [
         "Clean Architecture",
+        "MVVM",
         "BLoC",
         "Provider (ChangeNotifierProxyProvider)",
         "GetX",
+        "Dependency Injection",
+        "Repository Pattern",
         "Role-Based Access Control (RBAC)"
       ]
     },
     {
-      "id": "realtime",
-      "category": "Real-Time, Media & Hardware",
+      "id": "native",
+      "category": "Native & Hardware Integration",
       "icon": "cpu",
       "items": [
-        "Agora RTC Engine (VoIP & Video)",
-        "Picture-in-Picture (PiP)",
-        "Zebra DataWedge API (TC22/TC22R Handhelds)",
-        "UHF RFID (EPC)",
-        "1D/2D Barcode & QR Decoding",
-        "BLE (flutter_blue_plus, Isolated Foreground Tasks)",
-        "MQTT / Mosquitto (mqtt_client)",
-        "NFC (nfc_manager)"
+        "Android Platform Channels (MethodChannel, EventChannel)",
+        "Foreground Services",
+        "Broadcast Receivers",
+        "WindowManager Overlays",
+        "iOS PushKit",
+        "CallKit",
+        "Bluetooth Low Energy (BLE)",
+        "Dart Isolates",
+        "NFC",
+        "Zebra DataWedge API (UHF RFID, 1D/2D Barcode, QR)"
       ]
     },
     {
-      "id": "native",
-      "category": "Native Android Services",
+      "id": "realtime",
+      "category": "Real-Time, Media & Networking",
       "icon": "smartphone",
       "items": [
-        "Foreground Services",
-        "System Window Overlays (WindowManager)",
-        "Lock-Screen Keyguard Dismiss (CallLockScreenActivity)",
-        "FlutterEngineCache",
-        "Broadcast Receivers"
-      ]
-    },
-    {
-      "id": "mapping",
-      "category": "Mapping & RTLS",
-      "icon": "map",
-      "items": [
-        "Real-Time Location Systems (RTLS)",
-        "Custom Vector Floor Plans (flutter_map, latlong2)",
-        "Turn-by-Turn Wayfinding",
-        "2D/3D Map Rendering",
-        "Geofencing"
-      ]
-    },
-    {
-      "id": "storage",
-      "category": "Local Storage & Networking",
-      "icon": "database",
-      "items": [
-        "Sqflite",
-        "Hive",
-        "Shared Preferences",
-        "REST APIs",
-        "Dio / Http",
-        "Offline-First Sync Engines",
-        "Dynamic SSL Handshakes",
+        "Agora RTC (VoIP & Video)",
+        "Picture-in-Picture (PiP)",
+        "MQTT / Mosquitto",
+        "RESTful APIs",
+        "Dio",
+        "Http",
+        "Offline-First Sync",
+        "SSL/TLS",
         "Client-Side Media Compression"
       ]
     },
     {
+      "id": "mapping",
+      "category": "Mapping & Local Storage",
+      "icon": "map",
+      "items": [
+        "Real-Time Location Systems (RTLS)",
+        "Indoor Wayfinding",
+        "Geofencing",
+        "Custom Vector Floor Plans (flutter_map, latlong2)",
+        "SQLite (Sqflite)",
+        "Hive",
+        "Shared Preferences"
+      ]
+    },
+    {
       "id": "devops",
-      "category": "DevOps & Tools",
+      "category": "Testing, Release & Tools",
       "icon": "terminal",
       "items": [
-        "Git",
+        "Unit Testing",
+        "Widget Testing (flutter_test)",
+        "Firebase (FCM, Firestore, Auth)",
         "Google Play Console",
         "Apple App Store Connect",
+        "TestFlight",
         "ProGuard",
         "CocoaPods",
-        "Firebase (FCM, Firestore, Auth)"
+        "Git",
+        "Agile / Scrum"
       ]
     }
   ],
@@ -161,61 +163,65 @@
     {
       "company": "Trackerwave Pvt Ltd.",
       "role": "Flutter Developer",
-      "period": "Apr 2026 to Present",
+      "period": "Apr 2026 - Present",
       "current": true,
-      "summary": "Lead mobile architecture for enterprise healthcare RTLS and IoT solutions across Android, iOS, and multi-platform desktop targets.",
+      "summary": "Lead mobile architecture and delivery for enterprise Healthcare RTLS and IoT solutions across Android, iOS, and desktop platforms.",
       "highlights": [
         {
           "label": "VoIP & Emergency Calling",
-          "text": "Engineered full-duplex voice/video calling using Agora RTC, native Android WindowManager overlays, lock-screen call receivers, and PiP multitasking for hospital ambulance and emergency dispatch teams."
+          "text": "Engineered full-duplex voice/video calling using Agora RTC, native Android WindowManager overlays, lock-screen call receivers, iOS PushKit/CallKit, and PiP multitasking for hospital dispatch teams."
         },
         {
-          "label": "Zebra Hardware & RFID",
-          "text": "Integrated Zebra DataWedge API via native Kotlin broadcast receivers on TC22R devices to support hardware-triggered 1D/2D barcode, QR, and UHF RFID batch scans for asset audits."
+          "label": "Zebra Hardware & RFID Integration",
+          "text": "Built native Kotlin broadcast receivers for Zebra DataWedge API on TC22R handhelds, enabling hardware-triggered 1D/2D barcode, QR, and UHF RFID batch scanning for asset audits."
         },
         {
-          "label": "Clinical Workflows & Security",
-          "text": "Designed dynamic RBAC guards across Inpatient, Outpatient, and Infant Security modules, implementing automated porter task routing and quick-access permission gates."
+          "label": "IoT Device Configuration",
+          "text": "Assumed ownership of and modernized the Trackerwave Service app, implementing on-site BLE (MethodChannel/EventChannel) and remote MQTT device configuration with TDOA master/slave reader grouping on live floor maps."
         },
         {
-          "label": "Alert Lifecycle & Timelines",
-          "text": "Revamped real-time movement histories with chronological visual timelines, multi-criteria date filters, and live unread notification badges across 7+ hospital departments."
+          "label": "Clinical Workflows & RBAC Security",
+          "text": "Designed dynamic Role-Based Access Control (RBAC) guards across Inpatient, Outpatient, and Infant Security modules with automated porter task routing."
         },
         {
-          "label": "Optimization & Deployments",
-          "text": "Built client-side image compression pipelines slashing upload sizes by 60%, configured ProGuard rules, and managed store releases across Google Play and Apple App Store."
+          "label": "Real-Time Alert Timelines",
+          "text": "Revamped movement history tracking with chronological visual timelines, multi-criteria date filters, and live unread notification counters across 7+ hospital departments."
+        },
+        {
+          "label": "Performance & Store Releases",
+          "text": "Built client-side image compression pipelines reducing upload payload sizes by 60%, configured ProGuard obfuscation rules, and managed production and TestFlight releases across Google Play and Apple App Store."
         }
       ],
       "projects": [
         "Trackerwave Lite",
         "TW Porter",
         "Trackerwave SafeTag",
-        "Trackerwave Multi Display",
-        "Trackerwave Service"
+        "Trackerwave Service",
+        "Trackerwave Multi Display"
       ]
     },
     {
       "company": "Brain Magic Technova Pvt Ltd.",
       "role": "Flutter Developer",
-      "period": "Dec 2023 to Feb 2026 (2 Years 2 Months)",
+      "period": "Dec 2023 - Feb 2026 (2 Years 2 Months)",
       "current": false,
-      "summary": "Served as Project In-Charge for 10+ enterprise mobile apps, driving system architecture, UI layout, development sprints, code reviews, and store releases.",
+      "summary": "Served as Technical Lead for 10+ core enterprise mobile applications, overseeing system architecture, UI engineering, Agile sprint execution, code reviews, and store deployments.",
       "highlights": [
         {
           "label": "Enterprise App Delivery",
-          "text": "Engineered and deployed 30+ cross-platform Flutter applications across CRM, IoT, logistics, and industrial enterprise workflows."
+          "text": "Contributed to 30+ cross-platform Flutter applications and delivered 15+ production store deployments across CRM, IoT, logistics, and industrial workflows."
         },
         {
           "label": "Legacy Android Migration",
-          "text": "Migrated 2 legacy native Android production codebases (Java & Kotlin) into modular Flutter apps, matching native speed and cutting cross-platform maintenance overhead by 50%."
+          "text": "Migrated 2 legacy native Android production codebases (Java and Kotlin) into modular Flutter applications, matching native performance while reducing cross-platform maintenance overhead by 50%."
         },
         {
-          "label": "Offline-First Architecture",
-          "text": "Designed an offline-first data layer with Hive and Sqflite, ensuring operational business continuity in low-bandwidth or disconnected field environments."
+          "label": "Offline-First Data Architecture",
+          "text": "Designed resilient offline-first storage and sync layers using Hive and SQLite (Sqflite), ensuring uninterrupted field operations in low-bandwidth environments."
         },
         {
           "label": "Third-Party & Hardware Integrations",
-          "text": "Integrated third-party modules across 10+ RESTful APIs, Cashfree/Razorpay payment gateways, BLE modules, and OCR document extraction engines."
+          "text": "Integrated 10+ RESTful APIs, Cashfree and Razorpay payment gateways, BLE hardware modules, and OCR document extraction engines."
         }
       ],
       "projects": [
@@ -255,24 +261,16 @@
       "tags": ["Clean Architecture", "Provider", "Agora RTC", "PushKit/CallKit", "Zebra TC22R", "MQTT", "flutter_map", "SQLite"],
       "highlights": [
         {
-          "label": "Architecture",
-          "text": "Clean Architecture (Data, Domain, Presentation) with Provider (ChangeNotifierProxyProvider) for session-based dependency injection; SQLite offline cache."
+          "label": "Architecture & Offline Cache",
+          "text": "Architected Clean Architecture (Data, Domain, Presentation) with Provider (ChangeNotifierProxyProvider) for session-based dependency injection and SQLite offline caching."
         },
         {
-          "label": "Emergency Audio/Video Calling",
-          "text": "Real-time duplex calling with Agora RTC; Android foreground call overlays and lock-screen notifications; iOS VoIP calling via PushKit + CallKit, ringing even when the app is closed; FCM push."
+          "label": "Live Telemetrics & Hospital Modules",
+          "text": "Streamed live positions of assets, clinicians, and infants onto indoor vector floor plans (flutter_map, latlong2) via Mosquitto MQTT and REST feeds; integrated Infant Protection alerts, Porter queues, and WebView-embedded reports."
         },
         {
-          "label": "Zebra Enterprise RFID/Barcode Engine",
-          "text": "Native broadcast decoders for Zebra TC22R scan intents, powering audit sessions and inventory reconciliation, plus NFC, BLE and QR/barcode scanning."
-        },
-        {
-          "label": "Real-Time Telemetrics",
-          "text": "Mosquitto MQTT (mqtt_client) and REST feeds render live positions of assets, clinicians and infants on indoor floor plans (flutter_map, latlong2)."
-        },
-        {
-          "label": "Hospital Security & Logistics",
-          "text": "Infant Protection alerts, Porter dispatch queues, Inpatient/Outpatient tracking, role-based permissions, WebView-embedded forms and reports, live notification counters."
+          "label": "Emergency Calling & Zebra RFID",
+          "text": "Built full-duplex Agora RTC VoIP/Video with Android lock-screen overlays and iOS PushKit/CallKit, plus Zebra TC22R RFID/Barcode, NFC, and BLE audit scanning."
         }
       ]
     },
@@ -306,20 +304,12 @@
       "tags": ["Flutter", "Provider", "PushKit & CallKit", "FCM", "Lock-Screen UI", "WebView", "RBAC"],
       "highlights": [
         {
-          "label": "Architecture",
-          "text": "Flutter with Provider state management; REST APIs with automatic token refresh; QR-based environment setup."
+          "label": "End-to-End Porter Lifecycle",
+          "text": "Built end-to-end porter duty and request lifecycles with QR-based environment configuration, automatic token refresh, per-request chat, and document uploads."
         },
         {
-          "label": "Request Alerts",
-          "text": "Firebase push on Android and PushKit VoIP with CallKit on iOS, ringing even when the app is closed. A native Android call screen shows over the lock screen and other apps, with Accept, Reject and Info."
-        },
-        {
-          "label": "Porter Workflow",
-          "text": "Duty start and end, request lifecycle from accept to complete, self-requests, history timeline, pool groups."
-        },
-        {
-          "label": "Collaboration",
-          "text": "Per-request chat, document upload, WebView forms, role-based permissions."
+          "label": "High-Priority Dispatch Alerts",
+          "text": "Implemented high-priority dispatch alerts using FCM on Android (lock-screen overlay screen) and PushKit + CallKit VoIP ringing on iOS even when the app is terminated."
         }
       ]
     },
@@ -353,16 +343,55 @@
       "tags": ["flutter_blue_plus", "Foreground Service", "FCM", "Local Notifications", "Audioplayers", "QR Config"],
       "highlights": [
         {
-          "label": "Persistent Connectivity",
-          "text": "Built a zero-drop BLE scanner utilizing flutter_foreground_task and flutter_blue_plus running as an isolated OS foreground service, preserving Bluetooth pairing during background execution and device restarts."
+          "label": "Persistent BLE Background Service",
+          "text": "Developed a zero-drop BLE scanner running as an isolated OS foreground service (flutter_foreground_task, flutter_blue_plus), preserving Bluetooth pairing across background execution and device restarts."
         },
         {
-          "label": "Emergency Alert Dispatcher",
-          "text": "Configured a high-priority push notification engine with Firebase Cloud Messaging (FCM) and flutter_local_notifications, triggering real-time audible alarms via audioplayers upon SOS press or fall alerts."
+          "label": "SOS/Fall Dispatcher & QR Binding",
+          "text": "Built an SOS and fall-alert notification engine combining FCM, flutter_local_notifications, and audible alarms, plus runtime QR setup (mobile_scanner) for multi-tenant API binding."
+        }
+      ]
+    },
+    {
+      "id": "trackerwave-service",
+      "title": "Trackerwave Service – Reader & Radar Configuration Tool",
+      "company": "Trackerwave Pvt Ltd.",
+      "platforms": ["Android", "iOS"],
+      "category": "iot",
+      "categoryLabel": "IoT & BLE",
+      "banner": "assets/assets/banners/banner-trackerwave-service.png",
+      "tagline": "On-site BLE and remote MQTT provisioning tool with on-map TWR/TDOA master-slave switching for PoE readers and radars.",
+      "links": {
+        "appStore": "https://apps.apple.com/us/app/trackerwave-service/id6792723365",
+        "playStore": "https://play.google.com/store/apps/details?id=com.trackerwave.service"
+      },
+      "screenshots": [
+        {
+          "src": "assets/assets/projects/trackerwave-service-map.jpg",
+          "caption": "TDOA Master-Slave PoE Reader Floor Map"
         },
         {
-          "label": "Dynamic Configuration",
-          "text": "Implemented a camera QR-scan setup (mobile_scanner) to bind API base URLs, facility IDs, and tenant keys dynamically at runtime without app rebuilds."
+          "src": "assets/assets/projects/trackerwave-service-radar.jpg",
+          "caption": "Radar Reader Online/Offline MQTT & Wi-Fi Config"
+        },
+        {
+          "src": "assets/assets/projects/trackerwave-service-ble.jpg",
+          "caption": "BLE Reader Discovery & Signal Strength Scan"
+        },
+        {
+          "src": "assets/assets/projects/trackerwave-service-home.jpg",
+          "caption": "Service Quick Actions & Stock Management"
+        }
+      ],
+      "tags": ["Kotlin MethodChannel", "BLE", "MQTT", "TWR/TDOA", "PoE Readers", "Floor Maps"],
+      "highlights": [
+        {
+          "label": "BLE & Remote MQTT Configuration",
+          "text": "Refactored an inherited production codebase to support Bluetooth (Kotlin MethodChannel/EventChannel) and remote MQTT (mqtt_client) configuration with read-back verification and server sync."
+        },
+        {
+          "label": "On-Map TWR/TDOA Master-Slave Switching",
+          "text": "Implemented on-map TWR/TDOA master-slave switching for PoE readers (linking up to 5 slaves per master with MQTT reply confirmation) and remote tag-type filtering."
         }
       ]
     },
@@ -397,12 +426,12 @@
       "tags": ["Cross-Platform", "2D/3D Maps", "Turn-by-Turn Wayfinding", "SQLite Offline Graph", "Smart Queue"],
       "highlights": [
         {
-          "label": "Dynamic Display Engine",
-          "text": "Developed a multi-platform client (Android, iOS, Windows, macOS, Linux) serving dynamic operational modes (2D Floor Maps, 3D Interactive Maps, Smart Queue Displays, Reception Ticket Kiosks) governed by backend display attributes."
+          "label": "5-Platform Adaptive Display Engine",
+          "text": "Built a 5-platform adaptive client serving 2D/3D interactive floor maps, smart queue displays, and reception ticket kiosks driven by backend display attributes."
         },
         {
-          "label": "Indoor Navigation",
-          "text": "Integrated turn-by-turn navigation across floor nodes, path edges, and points of interest (POI) synchronized into local SQLite storage for fully offline map traversal."
+          "label": "Offline Turn-by-Turn Wayfinding",
+          "text": "Implemented offline turn-by-turn indoor navigation by synchronizing floor nodes, path edges, and points of interest (POI) into local SQLite storage."
         }
       ]
     },
@@ -414,7 +443,7 @@
       "category": "crm",
       "categoryLabel": "Enterprise CRM & Loyalty",
       "banner": "assets/assets/banners/banner-accurub-josh.png",
-      "tagline": "Field workforce CRM used daily by 50+ staff with 30-min GPS route auditing and AI-driven visit summaries.",
+      "tagline": "Field workforce CRM used daily by 50+ staff with 30-min GPS route auditing and AI-assisted visit summaries.",
       "links": {
         "playStore": "https://play.google.com/store/apps/details?id=com.accurub.accurubjosh"
       },
@@ -431,16 +460,8 @@
       "tags": ["Enterprise CRM", "GPS Route Audit", "Order Booking", "Payment Tracking", "AI Visit Summary"],
       "highlights": [
         {
-          "label": "Field Workforce Scale",
-          "text": "Architected a field workforce CRM application utilized daily by 50+ sales managers and field executives."
-        },
-        {
-          "label": "Real-Time GPS Auditing",
-          "text": "Built real-time location auditing via GPS, logging employee attendance and tracking field routes at 30-minute intervals."
-        },
-        {
-          "label": "Sales & AI Reporting",
-          "text": "Delivered order booking pipelines, campaign managers, and payment tracking modules with an automated AI-driven visit report summary generator."
+          "label": "Field Workforce CRM & GPS Auditing",
+          "text": "Architected a field sales CRM used daily by 50+ sales managers and field executives featuring 30-minute GPS route auditing, attendance logging, order booking, payment tracking, and AI-assisted visit report summaries."
         }
       ]
     },
@@ -477,54 +498,42 @@
       "tags": ["QR Redemption", "KYC Verification", "Cashfree API", "UPI Payouts", "High Concurrency"],
       "highlights": [
         {
-          "label": "Concurrent QR Redemption",
-          "text": "Implemented a secure QR coupon redemption system processing 500+ dealer claims simultaneously with real-time verification."
-        },
-        {
-          "label": "KYC & Instant Payouts",
-          "text": "Built KYC verification and automated UPI/Cashfree cash redemption pipelines directly to retailer bank accounts."
+          "label": "Concurrent QR Redemption & Payouts",
+          "text": "Engineered a concurrent QR coupon redemption pipeline processing 500+ simultaneous dealer claims with real-time verification, KYC workflows, and automated UPI/Cashfree payouts."
         }
       ]
     }
   ],
   "otherProjects": [
-    {
-      "name": "Trackerwave Service",
-      "company": "Trackerwave Pvt Ltd.",
-      "links": {
-        "appStore": "https://apps.apple.com/us/app/trackerwave-service/id6792723365",
-        "playStore": "https://play.google.com/store/apps/details?id=com.trackerwave.service"
-      }
-    },
     "V Track",
-    "GAM Tool",
-    "Lucas TVS Filters",
     "SalesCrest",
-    "JK Fenner Belt Selection Guide",
-    "Fumigation Booking App",
-    "Delphi TVS Product Catalogue",
-    "Sri Sai Warehouse Management App (QR-based inventory)",
-    "Language Learn Easy",
     "TEL Sales and Service",
-    "Brethioxne – Alcohol Detector & Attendance App (BLE + AI)",
+    "Sri Sai Warehouse Management App (QR-based inventory)",
+    "GAM Tool",
+    "Fumigation Booking App",
+    "Lucas TVS Filters",
+    "Delphi TVS Product Catalogue",
+    "JK Fenner Belt Selection Guide",
     "JK Fenner Interactive Display App",
-    "Roots Hotspot",
-    "PhysioPilot"
+    "Breathoxine (BLE Alcohol Detector & AI Attendance)",
+    "PhysioPilot",
+    "Language Learn Easy",
+    "Roots Hotspot"
   ],
   "education": [
     {
-      "degree": "B.E – Computer Science Engineering",
+      "degree": "B.E. in Computer Science and Engineering",
       "period": "2019 – 2023",
-      "score": "CGPA : 7.41",
+      "score": "CGPA: 7.41 / 10.0",
       "institution": "Christian College of Engineering and Technology",
       "affiliation": "Anna University",
       "type": "Degree"
     },
     {
       "degree": "Flutter & Dart: Complete Full Stack Mobile App Development",
-      "period": "Jan to Jun 2023 (6 Months)",
+      "period": "Jan 2023 – Jun 2023 (6 Months)",
       "score": "Certification",
-      "institution": "Yazhwin Pvt.Lmt.",
+      "institution": "Yazhwin Pvt. Ltd.",
       "affiliation": "Professional Training",
       "type": "Certification"
     },
